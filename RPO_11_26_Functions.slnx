@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RPO_11_26_Functions/RPO_11_26_Functions.vcxproj" Id="d2aa9488-2068-4810-bd81-98ff606b5fea" />
+</Solution>
